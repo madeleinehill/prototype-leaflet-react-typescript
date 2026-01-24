@@ -15,7 +15,7 @@
     "@types/react-leaflet": "^2.5.0",
     "@types/react-redux": "^7.1.7",
     "immutable": "^4.0.0-rc.12",
-    "lodash": "^4.17.15",
+    "lodash": "^4.17.23",
     "material-ui": "^0.20.2",
     "react": "^16.12.0",
     "react-dom": "^16.12.0",
